@@ -1454,5 +1454,13 @@
   "platform": "telegram",
   "text": "🍊 Sweet oranges originally come from which region?",
   "ts": "2026-11-28T13:00:15.453464+00:00"
+ },
+ {
+  "id": "tg-quiz-pineapple-name",
+  "concept": "pineapple-name",
+  "type": "quiz",
+  "platform": "telegram",
+  "text": "🍍 What's the word for pineapple in most European languages?",
+  "ts": "2026-11-28T21:00:49.363236+00:00"
  }
 ]
