@@ -1,5 +1,377 @@
 [
  {
+  "id": "tg-poll-hype-ready",
+  "type": "poll",
+  "concept": "hype-ready",
+  "question": "🏁 Something is warming up in the jungle garage. How ready are you?",
+  "options": [
+   "🔥 Engine already hot",
+   "🍌 Still peeling my banana",
+   "👀 Wait, what's coming?",
+   "🦧 Born ready"
+  ]
+ },
+ {
+  "id": "tg-poll-hype-guess",
+  "type": "poll",
+  "concept": "hype-guess",
+  "question": "👀 The jungle is whispering... what do YOU think is coming to Orange Racing?",
+  "options": [
+   "🤫 Something big",
+   "🍊 Something juicy",
+   "🦧 Something wild",
+   "🤷 No clue, but I'm hyped"
+  ]
+ },
+ {
+  "id": "tg-poll-hype-hype-meter",
+  "type": "poll",
+  "concept": "hype-hype-meter",
+  "question": "📈 Rate your current hype level for what's next in Orange Racing",
+  "options": [
+   "🍊 1 orange",
+   "🍊🍊 2 oranges",
+   "🍊🍊🍊 3 oranges",
+   "🔥 The whole orchard"
+  ]
+ },
+ {
+  "id": "tg-poll-hype-practice",
+  "type": "poll",
+  "concept": "hype-practice",
+  "question": "🏎 Be honest: have you been practicing in Orange Racing lately?",
+  "options": [
+   "💯 Every single day",
+   "🙈 A little, in secret",
+   "😴 Not yet, waking up now",
+   "🚀 Starting tonight"
+  ]
+ },
+ {
+  "id": "tg-poll-hype-secret",
+  "type": "poll",
+  "concept": "hype-secret",
+  "question": "🤐 Orango is keeping a secret and won't say a word. How long can you wait?",
+  "options": [
+   "⏳ Patient like a sloth",
+   "😬 A few days max",
+   "🙃 Already going crazy",
+   "🦧 Tell me NOW, Orango"
+  ]
+ },
+ {
+  "id": "tg-poll-hype-rumor",
+  "type": "poll",
+  "concept": "hype-rumor",
+  "question": "🌴 Jungle rumors are flying. Which vibe are you getting?",
+  "options": [
+   "🔥 Pure fire",
+   "🍌 Something bananas",
+   "🏁 Engines everywhere",
+   "🕵️ Too mysterious to tell"
+  ]
+ },
+ {
+  "id": "tg-poll-hype-mood",
+  "type": "poll",
+  "concept": "hype-mood",
+  "question": "🦧 Your mood while waiting for the next Orange Racing surprise?",
+  "options": [
+   "😎 Calm and confident",
+   "🤩 Can't sit still",
+   "🧐 Investigating clues",
+   "🍿 Popcorn ready"
+  ]
+ },
+ {
+  "id": "tg-poll-hype-invite",
+  "type": "poll",
+  "concept": "hype-invite",
+  "question": "🫂 When the next surprise drops, who are you bringing to the jungle?",
+  "options": [
+   "👯 My best friend",
+   "👨‍👩‍👧 The whole family",
+   "🎮 My gaming squad",
+   "🦧 Just me and my ape energy"
+  ]
+ },
+ {
+  "id": "tg-poll-hype-garage-door",
+  "type": "poll",
+  "concept": "hype-garage-door",
+  "question": "🚪 The jungle garage door is still closed. What do you hear behind it?",
+  "options": [
+   "🔧 Wrenches spinning",
+   "🏎 Engines roaring",
+   "🍊 Orango laughing",
+   "🤫 Total silence... suspicious"
+  ]
+ },
+ {
+  "id": "tg-poll-hype-notify",
+  "type": "poll",
+  "concept": "hype-notify",
+  "question": "🔔 How will you make sure you don't miss the next big Orange Racing news?",
+  "options": [
+   "📌 Checking pinned messages",
+   "💬 Living in the Discord",
+   "🐦 Watching X like a hawk",
+   "🦧 Never leaving this chat"
+  ]
+ },
+ {
+  "id": "tg-poll-hype-confidence",
+  "type": "poll",
+  "concept": "hype-confidence",
+  "question": "💪 Whatever is coming, how confident are you in your driving skills?",
+  "options": [
+   "🏆 I'm the jungle's best",
+   "🙂 Pretty solid",
+   "🤞 I'll figure it out",
+   "🍌 I mostly crash into bananas"
+  ]
+ },
+ {
+  "id": "tg-poll-hype-teaser-wish",
+  "type": "poll",
+  "concept": "hype-teaser-wish",
+  "question": "🎁 How do you want the next big news to arrive?",
+  "options": [
+   "💥 Out of nowhere",
+   "🧩 Slowly, clue by clue",
+   "📣 With a loud jungle drum",
+   "🍊 Hidden inside an orange"
+  ]
+ },
+ {
+  "id": "tg-poll-hype-crew-name",
+  "type": "poll",
+  "concept": "hype-crew-name",
+  "question": "🏷 If your Orange Racing crew had a name, it would be...",
+  "options": [
+   "🍊 Peel Racers",
+   "🦧 Ape Speed",
+   "🍌 Banana Drift",
+   "🌴 Jungle Thunder"
+  ]
+ },
+ {
+  "id": "tg-poll-hype-pre-race-snack",
+  "type": "poll",
+  "concept": "hype-pre-race-snack",
+  "question": "🍽 Snack of choice while you warm up for what's next?",
+  "options": [
+   "🍊 Fresh oranges",
+   "🍌 Bananas, obviously",
+   "🥭 Mango power",
+   "☕ Pure coffee"
+  ]
+ },
+ {
+  "id": "tg-poll-hype-prediction-level",
+  "type": "poll",
+  "concept": "hype-prediction-level",
+  "question": "🔮 Your prediction skills: how close do you think you'll guess what's coming?",
+  "options": [
+   "🎯 Nailed it already",
+   "🤏 Somewhat close",
+   "🌀 Totally off",
+   "🙈 I'd rather be surprised"
+  ]
+ },
+ {
+  "id": "tg-poll-hype-spread-word",
+  "type": "poll",
+  "concept": "hype-spread-word",
+  "question": "📣 Are you telling your friends that something is cooking in the jungle?",
+  "options": [
+   "✅ Already did",
+   "🔜 Doing it today",
+   "🤫 Keeping it secret",
+   "❓ What is cooking?!"
+  ]
+ },
+ {
+  "id": "tg-engage-hype-01",
+  "type": "engage",
+  "concept": "hype-engage-01",
+  "text": "👀 Orango has been spotted sneaking into the garage at night. What do you think he's up to? Wrong answers only. 🦧"
+ },
+ {
+  "id": "tg-engage-hype-02",
+  "type": "engage",
+  "concept": "hype-engage-02",
+  "text": "🏁 Quick one, Peelers: what's your best Orange Racing moment so far? Tell the Troop. 🍊\n🎮 https://orangeracing.duckdns.org"
+ },
+ {
+  "id": "tg-engage-hype-03",
+  "type": "engage",
+  "concept": "hype-engage-03",
+  "text": "🤫 Something is cooking in the jungle and Orango won't spill. Describe your hype in exactly three emojis."
+ },
+ {
+  "id": "tg-engage-hype-04",
+  "type": "engage",
+  "concept": "hype-engage-04",
+  "text": "🔧 If you could whisper one wish to the Orange Racing devs right now, what would it be?"
+ },
+ {
+  "id": "tg-engage-hype-05",
+  "type": "engage",
+  "concept": "hype-engage-05",
+  "text": "🌴 The jungle drums are getting louder. Who here is already warming up their engine? Raise your banana! 🍌"
+ },
+ {
+  "id": "tg-engage-hype-06",
+  "type": "engage",
+  "concept": "hype-engage-06",
+  "text": "🦧 Tag the friend who would absolutely crush it in Orange Racing. Bonus points if they don't know it yet."
+ },
+ {
+  "id": "tg-engage-hype-07",
+  "type": "engage",
+  "concept": "hype-engage-07",
+  "text": "🕵️ Detective mode ON: anyone noticed anything unusual in the jungle lately? Share your theories (and keep them wild)."
+ },
+ {
+  "id": "tg-engage-hype-08",
+  "type": "engage",
+  "concept": "hype-engage-08",
+  "text": "🍊 Hype check! On a scale from 1 orange to a full orchard, how excited are you for what's next?"
+ },
+ {
+  "id": "tg-engage-hype-09",
+  "type": "engage",
+  "concept": "hype-engage-09",
+  "text": "🏎 Be honest: are you a smooth driver or a total chaos ape in Orange Racing?"
+ },
+ {
+  "id": "tg-engage-hype-10",
+  "type": "engage",
+  "concept": "hype-engage-10",
+  "text": "🎮 How many races did you play this week? Drop your number and let's see who's the most dedicated Peeler.\n👉 https://orangeracing.duckdns.org"
+ },
+ {
+  "id": "tg-engage-hype-11",
+  "type": "engage",
+  "concept": "hype-engage-11",
+  "text": "🤐 Orango has a secret and he's terrible at keeping it. What do you think he'll accidentally reveal first? 😂"
+ },
+ {
+  "id": "tg-engage-hype-12",
+  "type": "engage",
+  "concept": "hype-engage-12",
+  "text": "💬 What's the one word that describes the vibe in the jungle right now?"
+ },
+ {
+  "id": "tg-engage-hype-13",
+  "type": "engage",
+  "concept": "hype-engage-13",
+  "text": "🍌 What's your secret driving trick in Orange Racing? Share it... or keep it for yourself. 😏"
+ },
+ {
+  "id": "tg-engage-hype-14",
+  "type": "engage",
+  "concept": "hype-engage-14",
+  "text": "🔥 What would make you scream \"LET'S GOOO\" in this chat? Tell us your dream jungle news."
+ },
+ {
+  "id": "tg-engage-hype-15",
+  "type": "engage",
+  "concept": "hype-engage-15",
+  "text": "🦧 New Peelers, welcome! Jump into Orange Racing and tell us how your first race went.\n🎮 https://orangeracing.duckdns.org"
+ },
+ {
+  "id": "tg-engage-hype-16",
+  "type": "engage",
+  "concept": "hype-engage-16",
+  "text": "⏳ Waiting for news is hard. What are you doing to pass the time? Practicing? Memeing? Both?"
+ },
+ {
+  "id": "tg-engage-hype-17",
+  "type": "engage",
+  "concept": "hype-engage-17",
+  "text": "🎨 If Orange Racing had a new paint job for your ride, what colours would you pick?"
+ },
+ {
+  "id": "tg-engage-hype-18",
+  "type": "engage",
+  "concept": "hype-engage-18",
+  "text": "📢 The Discord is where the jungle gets loud. Already in? Say hi there too! 👋\n💬 https://discord.gg/nMsM9ETSQs"
+ },
+ {
+  "id": "tg-engage-hype-19",
+  "type": "engage",
+  "concept": "hype-engage-19",
+  "text": "🧠 Theory time: what's the craziest thing you think could happen in the jungle soon? Go wild, no wrong answers."
+ },
+ {
+  "id": "tg-engage-hype-20",
+  "type": "engage",
+  "concept": "hype-engage-20",
+  "text": "🏆 Who's the best Orange Racing driver you know in this group? Give them a shout-out."
+ },
+ {
+  "id": "tg-engage-hype-21",
+  "type": "engage",
+  "concept": "hype-engage-21",
+  "text": "🤝 Multiplayer is live: who did you race against last time? Tag your rival. 😤🍊"
+ },
+ {
+  "id": "tg-engage-hype-22",
+  "type": "engage",
+  "concept": "hype-engage-22",
+  "text": "🍿 Grab the popcorn. Something is moving in the shadows of the jungle. How are you feeling about it?"
+ },
+ {
+  "id": "tg-engage-hype-23",
+  "type": "engage",
+  "concept": "hype-engage-23",
+  "text": "🌙 Late night question: do you play Orange Racing better at night or during the day?"
+ },
+ {
+  "id": "tg-engage-hype-24",
+  "type": "engage",
+  "concept": "hype-engage-24",
+  "text": "🎧 What music do you blast while racing in the jungle? Share your soundtrack."
+ },
+ {
+  "id": "tg-engage-hype-25",
+  "type": "engage",
+  "concept": "hype-engage-25",
+  "text": "🐒 If Orango gave you one hint about what's coming, what would you want it to be about? (He won't, but dream big.)"
+ },
+ {
+  "id": "tg-engage-hype-26",
+  "type": "engage",
+  "concept": "hype-engage-26",
+  "text": "✨ Finish this sentence: \"When the jungle finally reveals its secret, I will...\""
+ },
+ {
+  "id": "tg-engage-hype-27",
+  "type": "engage",
+  "concept": "hype-engage-27",
+  "text": "📸 Post a screenshot of your best Orange Racing run and show the Troop what you've got! 🏁"
+ },
+ {
+  "id": "tg-engage-hype-28",
+  "type": "engage",
+  "concept": "hype-engage-28",
+  "text": "🦍 Who's been the most active Peeler this week? Let's show them some love. ❤️"
+ },
+ {
+  "id": "tg-engage-hype-29",
+  "type": "engage",
+  "concept": "hype-engage-29",
+  "text": "🍊 The orange is almost ripe... What do you think happens when it's ready to peel? 👀"
+ },
+ {
+  "id": "tg-engage-hype-30",
+  "type": "engage",
+  "concept": "hype-engage-30",
+  "text": "💪 Practice makes perfect, right? Tell us one thing you want to improve in your driving."
+ },
+ {
   "id": "tg-quiz-btc-max-supply",
   "type": "quiz",
   "concept": "btc-max-supply",

@@ -39,7 +39,7 @@
       "22:00": "engage"
     },
     "footer": "🍊 Peel the hype. Release the ape.\n🐦 Follow us on X: https://x.com/orangeorangus\n⚠️ Official links only in pinned messages. Admins never DM first.",
-    "poll_times": [],
+    "poll_times": ["20:00"],
     "friday": {
       "enabled": false,
       "time": "16:00",
