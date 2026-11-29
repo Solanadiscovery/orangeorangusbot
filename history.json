@@ -1462,5 +1462,13 @@
   "platform": "telegram",
   "text": "🍍 What's the word for pineapple in most European languages?",
   "ts": "2026-11-28T21:00:49.363236+00:00"
+ },
+ {
+  "id": "tg-quiz-pubkey",
+  "concept": "pubkey",
+  "type": "quiz",
+  "platform": "telegram",
+  "text": "🧠 What is safe to share so someone can send you crypto?",
+  "ts": "2026-11-29T09:00:14.024769+00:00"
  }
 ]
