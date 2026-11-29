@@ -1470,5 +1470,13 @@
   "platform": "telegram",
   "text": "🧠 What is safe to share so someone can send you crypto?",
   "ts": "2026-11-29T09:00:14.024769+00:00"
+ },
+ {
+  "id": "tg-quiz-meme-doge",
+  "concept": "meme-doge",
+  "type": "quiz",
+  "platform": "telegram",
+  "text": "😂 Which dog breed became crypto's most famous meme?",
+  "ts": "2026-11-29T13:01:02.905689+00:00"
  }
 ]
