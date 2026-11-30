@@ -1494,5 +1494,13 @@
   "platform": "telegram",
   "text": "🏁 Quick one, Peelers: what's your best Orange Racing moment so far? Tell the Troop. 🍊\n🎮 https://orangeracing.duckdns.org",
   "ts": "2026-11-30T13:00:03.852371+00:00"
+ },
+ {
+  "id": "tg-poll-hype-ready",
+  "concept": "hype-ready",
+  "type": "poll",
+  "platform": "telegram",
+  "text": "🏁 Something is warming up in the jungle garage. How ready are you?",
+  "ts": "2026-11-30T19:00:27.734927+00:00"
  }
 ]
