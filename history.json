@@ -1478,5 +1478,13 @@
   "platform": "telegram",
   "text": "😂 Which dog breed became crypto's most famous meme?",
   "ts": "2026-11-29T13:01:02.905689+00:00"
+ },
+ {
+  "id": "tg-engage-hype-01",
+  "concept": "hype-engage-01",
+  "type": "engage",
+  "platform": "telegram",
+  "text": "👀 Orango has been spotted sneaking into the garage at night. What do you think he's up to? Wrong answers only. 🦧",
+  "ts": "2026-11-30T09:00:47.069920+00:00"
  }
 ]
