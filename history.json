@@ -1526,5 +1526,13 @@
   "platform": "telegram",
   "text": "🌴 The jungle drums are getting louder. Who here is already warming up their engine? Raise your banana! 🍌",
   "ts": "2026-12-01T13:00:59.720176+00:00"
+ },
+ {
+  "id": "tg-poll-hype-guess",
+  "concept": "hype-guess",
+  "type": "poll",
+  "platform": "telegram",
+  "text": "👀 The jungle is whispering... what do YOU think is coming to Orange Racing?",
+  "ts": "2026-12-01T19:00:36.224934+00:00"
  }
 ]
