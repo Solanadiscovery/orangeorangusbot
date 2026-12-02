@@ -1542,5 +1542,13 @@
   "platform": "telegram",
   "text": "🦧 Tag the friend who would absolutely crush it in Orange Racing. Bonus points if they don't know it yet.",
   "ts": "2026-12-01T21:01:20.745508+00:00"
+ },
+ {
+  "id": "tg-engage-hype-07",
+  "concept": "hype-engage-07",
+  "type": "engage",
+  "platform": "telegram",
+  "text": "🕵️ Detective mode ON: anyone noticed anything unusual in the jungle lately? Share your theories (and keep them wild).",
+  "ts": "2026-12-02T09:01:01.486301+00:00"
  }
 ]
