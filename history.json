@@ -1566,5 +1566,13 @@
   "platform": "telegram",
   "text": "📈 Rate your current hype level for what's next in Orange Racing",
   "ts": "2026-12-02T19:00:05.765748+00:00"
+ },
+ {
+  "id": "tg-engage-hype-09",
+  "concept": "hype-engage-09",
+  "type": "engage",
+  "platform": "telegram",
+  "text": "🏎 Be honest: are you a smooth driver or a total chaos ape in Orange Racing?",
+  "ts": "2026-12-02T21:00:12.117314+00:00"
  }
 ]
