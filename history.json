@@ -1550,5 +1550,13 @@
   "platform": "telegram",
   "text": "🕵️ Detective mode ON: anyone noticed anything unusual in the jungle lately? Share your theories (and keep them wild).",
   "ts": "2026-12-02T09:01:01.486301+00:00"
+ },
+ {
+  "id": "tg-engage-hype-08",
+  "concept": "hype-engage-08",
+  "type": "engage",
+  "platform": "telegram",
+  "text": "🍊 Hype check! On a scale from 1 orange to a full orchard, how excited are you for what's next?",
+  "ts": "2026-12-02T13:29:54.672753+00:00"
  }
 ]
