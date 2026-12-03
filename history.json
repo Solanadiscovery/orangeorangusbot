@@ -1590,5 +1590,13 @@
   "platform": "telegram",
   "text": "🤐 Orango has a secret and he's terrible at keeping it. What do you think he'll accidentally reveal first? 😂",
   "ts": "2026-12-03T13:00:23.401880+00:00"
+ },
+ {
+  "id": "tg-poll-hype-practice",
+  "concept": "hype-practice",
+  "type": "poll",
+  "platform": "telegram",
+  "text": "🏎 Be honest: have you been practicing in Orange Racing lately?",
+  "ts": "2026-12-03T19:01:00.458345+00:00"
  }
 ]
