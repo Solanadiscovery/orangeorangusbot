@@ -1574,5 +1574,13 @@
   "platform": "telegram",
   "text": "🏎 Be honest: are you a smooth driver or a total chaos ape in Orange Racing?",
   "ts": "2026-12-02T21:00:12.117314+00:00"
+ },
+ {
+  "id": "tg-engage-hype-10",
+  "concept": "hype-engage-10",
+  "type": "engage",
+  "platform": "telegram",
+  "text": "🎮 How many races did you play this week? Drop your number and let's see who's the most dedicated Peeler.\n👉 https://orangeracing.duckdns.org",
+  "ts": "2026-12-03T09:00:41.610697+00:00"
  }
 ]
