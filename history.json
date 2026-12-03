@@ -1598,5 +1598,13 @@
   "platform": "telegram",
   "text": "🏎 Be honest: have you been practicing in Orange Racing lately?",
   "ts": "2026-12-03T19:01:00.458345+00:00"
+ },
+ {
+  "id": "tg-engage-hype-12",
+  "concept": "hype-engage-12",
+  "type": "engage",
+  "platform": "telegram",
+  "text": "💬 What's the one word that describes the vibe in the jungle right now?",
+  "ts": "2026-12-03T21:01:04.737191+00:00"
  }
 ]
