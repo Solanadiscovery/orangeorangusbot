@@ -1630,5 +1630,13 @@
   "platform": "telegram",
   "text": "🤐 Orango is keeping a secret and won't say a word. How long can you wait?",
   "ts": "2026-12-04T19:00:18.337839+00:00"
+ },
+ {
+  "id": "tg-engage-hype-15",
+  "concept": "hype-engage-15",
+  "type": "engage",
+  "platform": "telegram",
+  "text": "🦧 New Peelers, welcome! Jump into Orange Racing and tell us how your first race went.\n🎮 https://orangeracing.duckdns.org",
+  "ts": "2026-12-04T21:00:25.601538+00:00"
  }
 ]
