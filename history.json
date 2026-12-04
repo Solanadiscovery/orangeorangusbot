@@ -1614,5 +1614,13 @@
   "platform": "telegram",
   "text": "🍌 What's your secret driving trick in Orange Racing? Share it... or keep it for yourself. 😏",
   "ts": "2026-12-04T09:00:40.398072+00:00"
+ },
+ {
+  "id": "tg-engage-hype-14",
+  "concept": "hype-engage-14",
+  "type": "engage",
+  "platform": "telegram",
+  "text": "🔥 What would make you scream \"LET'S GOOO\" in this chat? Tell us your dream jungle news.",
+  "ts": "2026-12-04T13:00:32.470016+00:00"
  }
 ]
