@@ -1646,5 +1646,13 @@
   "platform": "telegram",
   "text": "⏳ Waiting for news is hard. What are you doing to pass the time? Practicing? Memeing? Both?",
   "ts": "2026-12-05T09:00:21.895869+00:00"
+ },
+ {
+  "id": "tg-engage-hype-17",
+  "concept": "hype-engage-17",
+  "type": "engage",
+  "platform": "telegram",
+  "text": "🎨 If Orange Racing had a new paint job for your ride, what colours would you pick?",
+  "ts": "2026-12-05T13:00:56.480453+00:00"
  }
 ]
