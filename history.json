@@ -1654,5 +1654,13 @@
   "platform": "telegram",
   "text": "🎨 If Orange Racing had a new paint job for your ride, what colours would you pick?",
   "ts": "2026-12-05T13:00:56.480453+00:00"
+ },
+ {
+  "id": "tg-poll-hype-rumor",
+  "concept": "hype-rumor",
+  "type": "poll",
+  "platform": "telegram",
+  "text": "🌴 Jungle rumors are flying. Which vibe are you getting?",
+  "ts": "2026-12-05T19:00:48.272200+00:00"
  }
 ]
