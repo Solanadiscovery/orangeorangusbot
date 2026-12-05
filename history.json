@@ -1662,5 +1662,13 @@
   "platform": "telegram",
   "text": "🌴 Jungle rumors are flying. Which vibe are you getting?",
   "ts": "2026-12-05T19:00:48.272200+00:00"
+ },
+ {
+  "id": "tg-engage-hype-18",
+  "concept": "hype-engage-18",
+  "type": "engage",
+  "platform": "telegram",
+  "text": "📢 The Discord is where the jungle gets loud. Already in? Say hi there too! 👋\n💬 https://discord.gg/nMsM9ETSQs",
+  "ts": "2026-12-05T21:00:32.759316+00:00"
  }
 ]
