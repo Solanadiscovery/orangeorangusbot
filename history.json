@@ -1694,5 +1694,13 @@
   "platform": "telegram",
   "text": "🦧 Your mood while waiting for the next Orange Racing surprise?",
   "ts": "2026-12-06T19:00:15.139548+00:00"
+ },
+ {
+  "id": "tg-engage-hype-21",
+  "concept": "hype-engage-21",
+  "type": "engage",
+  "platform": "telegram",
+  "text": "🤝 Multiplayer is live: who did you race against last time? Tag your rival. 😤🍊",
+  "ts": "2026-12-06T21:00:04.782147+00:00"
  }
 ]
