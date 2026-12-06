@@ -1686,5 +1686,13 @@
   "platform": "telegram",
   "text": "🏆 Who's the best Orange Racing driver you know in this group? Give them a shout-out.",
   "ts": "2026-12-06T13:00:33.450178+00:00"
+ },
+ {
+  "id": "tg-poll-hype-mood",
+  "concept": "hype-mood",
+  "type": "poll",
+  "platform": "telegram",
+  "text": "🦧 Your mood while waiting for the next Orange Racing surprise?",
+  "ts": "2026-12-06T19:00:15.139548+00:00"
  }
 ]
