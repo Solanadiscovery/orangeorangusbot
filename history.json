@@ -1678,5 +1678,13 @@
   "platform": "telegram",
   "text": "🧠 Theory time: what's the craziest thing you think could happen in the jungle soon? Go wild, no wrong answers.",
   "ts": "2026-12-06T09:00:50.660445+00:00"
+ },
+ {
+  "id": "tg-engage-hype-20",
+  "concept": "hype-engage-20",
+  "type": "engage",
+  "platform": "telegram",
+  "text": "🏆 Who's the best Orange Racing driver you know in this group? Give them a shout-out.",
+  "ts": "2026-12-06T13:00:33.450178+00:00"
  }
 ]
