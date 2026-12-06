@@ -1670,5 +1670,13 @@
   "platform": "telegram",
   "text": "📢 The Discord is where the jungle gets loud. Already in? Say hi there too! 👋\n💬 https://discord.gg/nMsM9ETSQs",
   "ts": "2026-12-05T21:00:32.759316+00:00"
+ },
+ {
+  "id": "tg-engage-hype-19",
+  "concept": "hype-engage-19",
+  "type": "engage",
+  "platform": "telegram",
+  "text": "🧠 Theory time: what's the craziest thing you think could happen in the jungle soon? Go wild, no wrong answers.",
+  "ts": "2026-12-06T09:00:50.660445+00:00"
  }
 ]
