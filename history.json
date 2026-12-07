@@ -1718,5 +1718,13 @@
   "platform": "telegram",
   "text": "🌙 Late night question: do you play Orange Racing better at night or during the day?",
   "ts": "2026-12-07T13:00:55.357603+00:00"
+ },
+ {
+  "id": "tg-poll-hype-invite",
+  "concept": "hype-invite",
+  "type": "poll",
+  "platform": "telegram",
+  "text": "🫂 When the next surprise drops, who are you bringing to the jungle?",
+  "ts": "2026-12-07T19:00:43.510843+00:00"
  }
 ]
