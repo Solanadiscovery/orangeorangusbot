@@ -1726,5 +1726,13 @@
   "platform": "telegram",
   "text": "🫂 When the next surprise drops, who are you bringing to the jungle?",
   "ts": "2026-12-07T19:00:43.510843+00:00"
+ },
+ {
+  "id": "tg-engage-hype-24",
+  "concept": "hype-engage-24",
+  "type": "engage",
+  "platform": "telegram",
+  "text": "🎧 What music do you blast while racing in the jungle? Share your soundtrack.",
+  "ts": "2026-12-07T21:00:50.117117+00:00"
  }
 ]
