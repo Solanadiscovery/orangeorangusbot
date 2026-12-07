@@ -1702,5 +1702,13 @@
   "platform": "telegram",
   "text": "🤝 Multiplayer is live: who did you race against last time? Tag your rival. 😤🍊",
   "ts": "2026-12-06T21:00:04.782147+00:00"
+ },
+ {
+  "id": "tg-engage-hype-22",
+  "concept": "hype-engage-22",
+  "type": "engage",
+  "platform": "telegram",
+  "text": "🍿 Grab the popcorn. Something is moving in the shadows of the jungle. How are you feeling about it?",
+  "ts": "2026-12-07T09:00:21.870243+00:00"
  }
 ]
