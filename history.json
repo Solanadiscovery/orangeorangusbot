@@ -1710,5 +1710,13 @@
   "platform": "telegram",
   "text": "🍿 Grab the popcorn. Something is moving in the shadows of the jungle. How are you feeling about it?",
   "ts": "2026-12-07T09:00:21.870243+00:00"
+ },
+ {
+  "id": "tg-engage-hype-23",
+  "concept": "hype-engage-23",
+  "type": "engage",
+  "platform": "telegram",
+  "text": "🌙 Late night question: do you play Orange Racing better at night or during the day?",
+  "ts": "2026-12-07T13:00:55.357603+00:00"
  }
 ]
