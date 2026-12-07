@@ -12,9 +12,9 @@
   "telegram_poll": "2026-12-06 20:00"
  },
  "x_intro_done": true,
- "update_offset": 166186922,
+ "update_offset": 166186924,
  "og_existing_done": true,
- "welcome_id": 14800,
+ "welcome_id": 14833,
  "last_type": {
   "x": "hype",
   "telegram": "engage",
@@ -36,7 +36,7 @@
   "/social",
   "/web"
  ],
- "members_public": 293,
+ "members_public": 294,
  "filters_rev": {
   "/social": 9,
   "/demo": 1,
