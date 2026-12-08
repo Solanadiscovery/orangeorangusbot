@@ -1758,5 +1758,13 @@
   "platform": "telegram",
   "text": "🚪 The jungle garage door is still closed. What do you hear behind it?",
   "ts": "2026-12-08T19:00:48.739155+00:00"
+ },
+ {
+  "id": "tg-engage-hype-27",
+  "concept": "hype-engage-27",
+  "type": "engage",
+  "platform": "telegram",
+  "text": "📸 Post a screenshot of your best Orange Racing run and show the Troop what you've got! 🏁",
+  "ts": "2026-12-08T21:00:38.605800+00:00"
  }
 ]
