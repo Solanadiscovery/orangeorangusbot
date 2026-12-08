@@ -1734,5 +1734,13 @@
   "platform": "telegram",
   "text": "🎧 What music do you blast while racing in the jungle? Share your soundtrack.",
   "ts": "2026-12-07T21:00:50.117117+00:00"
+ },
+ {
+  "id": "tg-engage-hype-25",
+  "concept": "hype-engage-25",
+  "type": "engage",
+  "platform": "telegram",
+  "text": "🐒 If Orango gave you one hint about what's coming, what would you want it to be about? (He won't, but dream big.)",
+  "ts": "2026-12-08T09:00:10.185575+00:00"
  }
 ]
