@@ -1742,5 +1742,13 @@
   "platform": "telegram",
   "text": "🐒 If Orango gave you one hint about what's coming, what would you want it to be about? (He won't, but dream big.)",
   "ts": "2026-12-08T09:00:10.185575+00:00"
+ },
+ {
+  "id": "tg-engage-hype-26",
+  "concept": "hype-engage-26",
+  "type": "engage",
+  "platform": "telegram",
+  "text": "✨ Finish this sentence: \"When the jungle finally reveals its secret, I will...\"",
+  "ts": "2026-12-08T13:00:41.635368+00:00"
  }
 ]
