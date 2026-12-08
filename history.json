@@ -1750,5 +1750,13 @@
   "platform": "telegram",
   "text": "✨ Finish this sentence: \"When the jungle finally reveals its secret, I will...\"",
   "ts": "2026-12-08T13:00:41.635368+00:00"
+ },
+ {
+  "id": "tg-poll-hype-garage-door",
+  "concept": "hype-garage-door",
+  "type": "poll",
+  "platform": "telegram",
+  "text": "🚪 The jungle garage door is still closed. What do you hear behind it?",
+  "ts": "2026-12-08T19:00:48.739155+00:00"
  }
 ]
