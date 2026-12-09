@@ -1790,5 +1790,13 @@
   "platform": "telegram",
   "text": "🔔 How will you make sure you don't miss the next big Orange Racing news?",
   "ts": "2026-12-09T19:00:09.095897+00:00"
+ },
+ {
+  "id": "tg-engage-hype-30",
+  "concept": "hype-engage-30",
+  "type": "engage",
+  "platform": "telegram",
+  "text": "💪 Practice makes perfect, right? Tell us one thing you want to improve in your driving.",
+  "ts": "2026-12-09T21:00:36.080180+00:00"
  }
 ]
