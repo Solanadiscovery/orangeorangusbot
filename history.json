@@ -1782,5 +1782,13 @@
   "platform": "telegram",
   "text": "🍊 The orange is almost ripe... What do you think happens when it's ready to peel? 👀",
   "ts": "2026-12-09T13:00:54.230576+00:00"
+ },
+ {
+  "id": "tg-poll-hype-notify",
+  "concept": "hype-notify",
+  "type": "poll",
+  "platform": "telegram",
+  "text": "🔔 How will you make sure you don't miss the next big Orange Racing news?",
+  "ts": "2026-12-09T19:00:09.095897+00:00"
  }
 ]
