@@ -1766,5 +1766,13 @@
   "platform": "telegram",
   "text": "📸 Post a screenshot of your best Orange Racing run and show the Troop what you've got! 🏁",
   "ts": "2026-12-08T21:00:38.605800+00:00"
+ },
+ {
+  "id": "tg-engage-hype-28",
+  "concept": "hype-engage-28",
+  "type": "engage",
+  "platform": "telegram",
+  "text": "🦍 Who's been the most active Peeler this week? Let's show them some love. ❤️",
+  "ts": "2026-12-09T09:00:42.793911+00:00"
  }
 ]
