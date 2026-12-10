@@ -1,5 +1,581 @@
 [
  {
+  "id": "tg-quiz-mempool",
+  "type": "quiz",
+  "concept": "mempool",
+  "question": "🧠 Where do unconfirmed transactions wait before entering a block?",
+  "options": [
+   "The mempool",
+   "The wallet",
+   "The vault",
+   "The sidechain"
+  ],
+  "correct": 0,
+  "explanation": "The mempool is the waiting room for transactions."
+ },
+ {
+  "id": "tg-quiz-ngmi",
+  "type": "quiz",
+  "concept": "ngmi",
+  "question": "😬 In crypto slang, what does NGMI mean?",
+  "options": [
+   "Next Generation Mint Index",
+   "New Gas Mining Input",
+   "No Good Meme Idea",
+   "Not Gonna Make It"
+  ],
+  "correct": 3,
+  "explanation": ""
+ },
+ {
+  "id": "tg-quiz-dex",
+  "type": "quiz",
+  "concept": "dex",
+  "question": "🔁 A DEX is a...",
+  "options": [
+   "Digital index",
+   "Developer extension",
+   "Decentralized exchange",
+   "Data export"
+  ],
+  "correct": 2,
+  "explanation": ""
+ },
+ {
+  "id": "tg-quiz-2fa",
+  "type": "quiz",
+  "concept": "2fa",
+  "question": "🔐 Best extra protection for your accounts?",
+  "options": [
+   "Two-factor authentication",
+   "Saving keys in screenshots",
+   "Sharing passwords with admins",
+   "Same password everywhere"
+  ],
+  "correct": 0,
+  "explanation": "2FA with an app is much safer than SMS alone."
+ },
+ {
+  "id": "tg-quiz-admin-dm",
+  "type": "quiz",
+  "concept": "admin-dm",
+  "question": "⚠️ An 'admin' DMs you first offering help. What do you do?",
+  "options": [
+   "Ignore and report: admins never DM first",
+   "Pay the 'verification fee'",
+   "Send my seed phrase",
+   "Click their link"
+  ],
+  "correct": 0,
+  "explanation": "OrangeOrangus admins never DM first."
+ },
+ {
+  "id": "tg-quiz-eth-gas-unit",
+  "type": "quiz",
+  "concept": "eth-gas-unit",
+  "question": "⛽ Ethereum gas fees are usually shown in...",
+  "options": [
+   "Pips",
+   "Satoshis",
+   "Lamports",
+   "Gwei"
+  ],
+  "correct": 3,
+  "explanation": ""
+ },
+ {
+  "id": "tg-quiz-sol-block-time",
+  "type": "quiz",
+  "concept": "sol-block-time",
+  "question": "⚡ Roughly how fast is a Solana slot?",
+  "options": [
+   "About 1 hour",
+   "About 10 minutes",
+   "About 1 day",
+   "About 0.4 seconds"
+  ],
+  "correct": 3,
+  "explanation": "Solana targets ~400 ms slots."
+ },
+ {
+  "id": "tg-quiz-btc-block-time",
+  "type": "quiz",
+  "concept": "btc-block-time",
+  "question": "🧱 Average Bitcoin block time?",
+  "options": [
+   "About 10 minutes",
+   "About 1 second",
+   "About 1 hour",
+   "About 1 day"
+  ],
+  "correct": 0,
+  "explanation": ""
+ },
+ {
+  "id": "tg-quiz-whale",
+  "type": "quiz",
+  "concept": "whale",
+  "question": "🐋 In crypto slang, a 'whale' is...",
+  "options": [
+   "A type of wallet",
+   "Someone holding a huge amount",
+   "A slow blockchain",
+   "A failed project"
+  ],
+  "correct": 1,
+  "explanation": ""
+ },
+ {
+  "id": "tg-quiz-paper-hands",
+  "type": "quiz",
+  "concept": "paper-hands",
+  "question": "🧻 'Paper hands' means someone who...",
+  "options": [
+   "Buys every dip",
+   "Sells at the first scare",
+   "Writes the whitepaper",
+   "Prints memes"
+  ],
+  "correct": 1,
+  "explanation": ""
+ },
+ {
+  "id": "tg-quiz-orangutan-meaning",
+  "type": "quiz",
+  "concept": "orangutan-meaning",
+  "question": "🦧 'Orangutan' comes from Malay words meaning...",
+  "options": [
+   "Orange monkey",
+   "Person of the forest",
+   "Banana eater",
+   "King of trees"
+  ],
+  "correct": 1,
+  "explanation": "Orang = person, hutan = forest."
+ },
+ {
+  "id": "tg-quiz-orangutan-alone",
+  "type": "quiz",
+  "concept": "orangutan-alone",
+  "question": "🌳 Adult orangutans mostly live...",
+  "options": [
+   "Fairly solitary",
+   "Underground",
+   "On beaches",
+   "In herds of 100"
+  ],
+  "correct": 0,
+  "explanation": "They are the most solitary great apes."
+ },
+ {
+  "id": "tg-quiz-orange-color",
+  "type": "quiz",
+  "concept": "orange-color",
+  "question": "🍊 What came first in English?",
+  "options": [
+   "The fruit 'orange'",
+   "Neither, it's 'geoluhread'",
+   "The colour 'orange'",
+   "They appeared together"
+  ],
+  "correct": 0,
+  "explanation": "Before the fruit arrived, the colour was called 'yellow-red'."
+ },
+ {
+  "id": "tg-quiz-banana-curve",
+  "type": "quiz",
+  "concept": "banana-curve",
+  "question": "🍌 Why do bananas curve?",
+  "options": [
+   "They grow towards the sun",
+   "Monkeys bend them",
+   "They're packed that way",
+   "Gravity only"
+  ],
+  "correct": 0,
+  "explanation": "It's called negative geotropism."
+ },
+ {
+  "id": "tg-quiz-drift",
+  "type": "quiz",
+  "concept": "drift",
+  "question": "🏎 In racing, a 'drift' is when you...",
+  "options": [
+   "Stop in the pit lane",
+   "Overtake on a straight",
+   "Start before the light",
+   "Slide sideways through a turn"
+  ],
+  "correct": 3,
+  "explanation": ""
+ },
+ {
+  "id": "tg-quiz-pole-position",
+  "type": "quiz",
+  "concept": "pole-position",
+  "question": "🏁 'Pole position' means...",
+  "options": [
+   "Finishing last",
+   "Crashing at the start",
+   "Starting first on the grid",
+   "Driving with a flag"
+  ],
+  "correct": 2,
+  "explanation": ""
+ },
+ {
+  "id": "tg-quiz-racing-line",
+  "type": "quiz",
+  "concept": "racing-line",
+  "question": "🛣 The 'racing line' is...",
+  "options": [
+   "The finish line",
+   "A queue of cars",
+   "The fastest path through the track",
+   "The pit wall"
+  ],
+  "correct": 2,
+  "explanation": ""
+ },
+ {
+  "id": "tg-quiz-slipstream",
+  "type": "quiz",
+  "concept": "slipstream",
+  "question": "💨 Following close behind another car to go faster is called...",
+  "options": [
+   "Skidding",
+   "Bumping",
+   "Slipstreaming",
+   "Boosting"
+  ],
+  "correct": 2,
+  "explanation": ""
+ },
+ {
+  "id": "tg-quiz-chequered-flag",
+  "type": "quiz",
+  "concept": "chequered-flag",
+  "question": "🏁 What does the chequered flag mean?",
+  "options": [
+   "Danger on track",
+   "The race is over",
+   "Start the race",
+   "Pit stop now"
+  ],
+  "correct": 1,
+  "explanation": ""
+ },
+ {
+  "id": "tg-quiz-mango-family",
+  "type": "quiz",
+  "concept": "mango-family",
+  "question": "🥭 Mangoes belong to the same plant family as...",
+  "options": [
+   "Cashews",
+   "Coconuts",
+   "Bananas",
+   "Oranges"
+  ],
+  "correct": 0,
+  "explanation": "Mango, cashew and pistachio are cousins!"
+ },
+ {
+  "id": "tg-quiz-pineapple-years",
+  "type": "quiz",
+  "concept": "pineapple-years",
+  "question": "🍍 How long can a pineapple take to grow?",
+  "options": [
+   "1 week",
+   "1 month",
+   "10 years",
+   "Up to 2-3 years"
+  ],
+  "correct": 3,
+  "explanation": ""
+ },
+ {
+  "id": "tg-meme-dec-01",
+  "type": "meme",
+  "concept": "meme-dec-01",
+  "text": "Orango at the starting line: one hand on the wheel, one hand on a banana. Priorities. 🍌🏎"
+ },
+ {
+  "id": "tg-meme-dec-02",
+  "type": "meme",
+  "concept": "meme-dec-02",
+  "text": "Me: I'll play one quick race.\nAlso me, 3 hours later: just one more. 🦧🏁"
+ },
+ {
+  "id": "tg-meme-dec-03",
+  "type": "meme",
+  "concept": "meme-dec-03",
+  "text": "Rug Gorilla tried to join the championship. Orango checked the name list: not in this jungle. 🦍🚫"
+ },
+ {
+  "id": "tg-meme-dec-04",
+  "type": "meme",
+  "concept": "meme-dec-04",
+  "text": "Nobody:\nOrango in the last corner: DRIFT MODE ACTIVATED 🌀🍊"
+ },
+ {
+  "id": "tg-meme-dec-05",
+  "type": "meme",
+  "concept": "meme-dec-05",
+  "text": "When your friend says they're 'not competitive' and then rage-quits after second place. 😤🏎"
+ },
+ {
+  "id": "tg-meme-dec-06",
+  "type": "meme",
+  "concept": "meme-dec-06",
+  "text": "Orango's driving school, lesson 1: brakes are optional. Lesson 2: please use the brakes. 🦧"
+ },
+ {
+  "id": "tg-meme-dec-07",
+  "type": "meme",
+  "concept": "meme-dec-07",
+  "text": "POV: you finally picked your racer name and realise it's forever. Choose wisely, Peelers. 😅"
+ },
+ {
+  "id": "tg-meme-dec-08",
+  "type": "meme",
+  "concept": "meme-dec-08",
+  "text": "December in the jungle: Christmas lights on the trees, engines in the garage, oranges everywhere. 🎄🍊"
+ },
+ {
+  "id": "tg-meme-dec-09",
+  "type": "meme",
+  "concept": "meme-dec-09",
+  "text": "Orango doesn't check the charts. Orango checks the lap times. ⏱🦧"
+ },
+ {
+  "id": "tg-meme-dec-10",
+  "type": "meme",
+  "concept": "meme-dec-10",
+  "text": "That moment you overtake someone on the last corner and pretend it was planned. 😎🏁"
+ },
+ {
+  "id": "tg-meme-dec-11",
+  "type": "meme",
+  "concept": "meme-dec-11",
+  "text": "My racing strategy: full speed, zero thinking, maximum vibes. 🦧💨"
+ },
+ {
+  "id": "tg-meme-dec-12",
+  "type": "meme",
+  "concept": "meme-dec-12",
+  "text": "Santa asked Orango what he wants for Christmas. Orango: 'a faster lap'. 🎅🍊"
+ },
+ {
+  "id": "tg-meme-dec-13",
+  "type": "meme",
+  "concept": "meme-dec-13",
+  "text": "Peelers waiting for the next race to start like: 👀👀👀"
+ },
+ {
+  "id": "tg-meme-dec-14",
+  "type": "meme",
+  "concept": "meme-dec-14",
+  "text": "Orango's New Year's resolution: fewer crashes. Probability: low. 🦧💥"
+ },
+ {
+  "id": "tg-meme-dec-15",
+  "type": "meme",
+  "concept": "meme-dec-15",
+  "text": "Me explaining to my family why I'm screaming at a jungle racing game at 11 PM. 🙈"
+ },
+ {
+  "id": "tg-meme-dec-16",
+  "type": "meme",
+  "concept": "meme-dec-16",
+  "text": "The jungle has two seasons: racing season and memes about racing season. 🍊"
+ },
+ {
+  "id": "tg-meme-dec-17",
+  "type": "meme",
+  "concept": "meme-dec-17",
+  "text": "Orango after one lucky win: 'I'm basically a pro now.' 🦧🏆"
+ },
+ {
+  "id": "tg-meme-dec-18",
+  "type": "meme",
+  "concept": "meme-dec-18",
+  "text": "Bananas on the track? Orango calls that a snack break. 🍌"
+ },
+ {
+  "id": "tg-meme-dec-19",
+  "type": "meme",
+  "concept": "meme-dec-19",
+  "text": "When the multiplayer lobby fills up and you see your rival's name: here we go again. 😤"
+ },
+ {
+  "id": "tg-meme-dec-20",
+  "type": "meme",
+  "concept": "meme-dec-20",
+  "text": "Orango's pit crew: three oranges and a very confused parrot. 🦜🍊"
+ },
+ {
+  "id": "tg-meme-dec-21",
+  "type": "meme",
+  "concept": "meme-dec-21",
+  "text": "Monday mood: Orango still in pyjamas, already in the garage. 🦧🔧"
+ },
+ {
+  "id": "tg-meme-dec-22",
+  "type": "meme",
+  "concept": "meme-dec-22",
+  "text": "Weekend plan: race, meme, sleep, repeat. 🔁🍊"
+ },
+ {
+  "id": "tg-meme-dec-23",
+  "type": "meme",
+  "concept": "meme-dec-23",
+  "text": "Orango trying to read the rules vs Orango trying to just drive. 📜➡️🏎"
+ },
+ {
+  "id": "tg-meme-dec-24",
+  "type": "meme",
+  "concept": "meme-dec-24",
+  "text": "Every Peeler after a perfect lap: screenshot or it didn't happen. 📸"
+ },
+ {
+  "id": "tg-engage-dec-01",
+  "type": "engage",
+  "concept": "engage-dec-01",
+  "text": "🏁 The Ape Speed Championship starts on 14 December! Have you already chosen your racer name? Tell us below. 🦧\n🎮 https://orangeracing.duckdns.org"
+ },
+ {
+  "id": "tg-engage-dec-02",
+  "type": "engage",
+  "concept": "engage-dec-02",
+  "text": "🎥 Creator Contest is live until 20 December: make a post or video about the Ape Speed Championship on X and tag @OrangeOrangus. Full rules on our X. Who's in? 🙋"
+ },
+ {
+  "id": "tg-engage-dec-03",
+  "type": "engage",
+  "concept": "engage-dec-03",
+  "text": "🎄 Christmas track vibes: are you better uphill or downhill? Be honest. 🏔"
+ },
+ {
+  "id": "tg-engage-dec-04",
+  "type": "engage",
+  "concept": "engage-dec-04",
+  "text": "🔗 Reminder: to sign up for the Ape Speed Championship you need a linked wallet in the game. Already done? ✅\n🎮 https://orangeracing.duckdns.org"
+ },
+ {
+  "id": "tg-engage-dec-05",
+  "type": "engage",
+  "concept": "engage-dec-05",
+  "text": "🎬 Creators, show us your style! Drop the link to your Ape Speed Championship post here so the Troop can support it. 🔥"
+ },
+ {
+  "id": "tg-engage-dec-06",
+  "type": "engage",
+  "concept": "engage-dec-06",
+  "text": "⏱ What's your best lap time right now? Share it and see who's the fastest Peeler in the group.\n🎮 https://orangeracing.duckdns.org"
+ },
+ {
+  "id": "tg-engage-dec-07",
+  "type": "engage",
+  "concept": "engage-dec-07",
+  "text": "🦧 Racer names are permanent. What name did you pick, and why?"
+ },
+ {
+  "id": "tg-engage-dec-08",
+  "type": "engage",
+  "concept": "engage-dec-08",
+  "text": "🧠 Share one tip for new players before the championship starts. Help the Troop get faster! 💨"
+ },
+ {
+  "id": "tg-engage-dec-09",
+  "type": "engage",
+  "concept": "engage-dec-09",
+  "text": "📸 Post your best Orange Racing screenshot of the week. Let's fill the chat with speed. 🏎"
+ },
+ {
+  "id": "tg-engage-dec-10",
+  "type": "engage",
+  "concept": "engage-dec-10",
+  "text": "👋 New here? Welcome to the jungle! Pick your racer name, try a race and tell us how it went.\n🎮 https://orangeracing.duckdns.org"
+ },
+ {
+  "id": "tg-engage-dec-11",
+  "type": "engage",
+  "concept": "engage-dec-11",
+  "text": "🏆 Who's your pick to finish top 3 in the Ape Speed Championship? Tag them (or yourself 😏)."
+ },
+ {
+  "id": "tg-engage-dec-12",
+  "type": "engage",
+  "concept": "engage-dec-12",
+  "text": "🎨 Creator Contest idea time: meme, short video, or epic race clip? What are you making?"
+ },
+ {
+  "id": "tg-engage-dec-13",
+  "type": "engage",
+  "concept": "engage-dec-13",
+  "text": "🗓 The championship runs until 6 January. How many races are you planning to play? 🦧\n🎮 https://orangeracing.duckdns.org"
+ },
+ {
+  "id": "tg-engage-dec-14",
+  "type": "engage",
+  "concept": "engage-dec-14",
+  "text": "🔥 Rate your hype for the Ape Speed Championship from 1 to 10. Go!"
+ },
+ {
+  "id": "tg-engage-dec-15",
+  "type": "engage",
+  "concept": "engage-dec-15",
+  "text": "🤝 Who are you training with before the championship? Tag your racing buddy."
+ },
+ {
+  "id": "tg-engage-dec-16",
+  "type": "engage",
+  "concept": "engage-dec-16",
+  "text": "💬 Our Discord is buzzing with racers. Come say hi and find people to race with!\n💬 https://discord.gg/nMsM9ETSQs"
+ },
+ {
+  "id": "tg-engage-dec-17",
+  "type": "engage",
+  "concept": "engage-dec-17",
+  "text": "🎧 What's playing in your headphones while you race? Drop your championship playlist."
+ },
+ {
+  "id": "tg-engage-dec-18",
+  "type": "engage",
+  "concept": "engage-dec-18",
+  "text": "🍊 One word to describe the Christmas track. Go!"
+ },
+ {
+  "id": "tg-engage-dec-19",
+  "type": "engage",
+  "concept": "engage-dec-19",
+  "text": "📣 Creator Contest closes on 20 December. Last call, creators: what are you still working on? ⏳"
+ },
+ {
+  "id": "tg-engage-dec-20",
+  "type": "engage",
+  "concept": "engage-dec-20",
+  "text": "🦧 Biggest mistake you made in your last race? We've all been there. 😂"
+ },
+ {
+  "id": "tg-engage-dec-21",
+  "type": "engage",
+  "concept": "engage-dec-21",
+  "text": "🏁 Championship racers: how's your week going? Share your progress!"
+ },
+ {
+  "id": "tg-engage-dec-23",
+  "type": "engage",
+  "concept": "engage-dec-23",
+  "text": "🎁 What would make your holidays perfect: a new personal best, a win against your rival, or both?"
+ },
+ {
+  "id": "tg-engage-dec-24",
+  "type": "engage",
+  "concept": "engage-dec-24",
+  "text": "🌍 Where are you racing from? Let's see how global the Troop is. 🗺"
+ },
+ {
   "id": "tg-poll-hype-ready",
   "type": "poll",
   "concept": "hype-ready",
