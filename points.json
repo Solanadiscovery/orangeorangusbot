@@ -1275,7 +1275,7 @@
   "6920310537": {
    "name": "Ninnzu Emily",
    "pts": 15,
-   "x": "",
+   "x": "mon_kinu",
    "checkin": "2026-12-10",
    "day": {
     "d": "2026-12-10",
@@ -1289,7 +1289,8 @@
     "first"
    ],
    "streak": 1,
-   "best_streak": 1
+   "best_streak": 1,
+   "x_changed": false
   }
  },
  "tweets": {
