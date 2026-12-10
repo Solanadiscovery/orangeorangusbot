@@ -1274,12 +1274,12 @@
   },
   "6920310537": {
    "name": "Ninnzu Emily",
-   "pts": 10,
+   "pts": 15,
    "x": "",
-   "checkin": "",
+   "checkin": "2026-12-10",
    "day": {
     "d": "2026-12-10",
-    "p": 10
+    "p": 15
    },
    "joined": true,
    "strikes": 0,
@@ -1287,7 +1287,9 @@
    "first": "2026-12-10T06:09:51.393864+00:00",
    "badges": [
     "first"
-   ]
+   ],
+   "streak": 1,
+   "best_streak": 1
   }
  },
  "tweets": {
