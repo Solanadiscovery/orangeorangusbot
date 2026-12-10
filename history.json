@@ -1798,5 +1798,13 @@
   "platform": "telegram",
   "text": "💪 Practice makes perfect, right? Tell us one thing you want to improve in your driving.",
   "ts": "2026-12-09T21:00:36.080180+00:00"
+ },
+ {
+  "id": "tg-poll-hype-confidence",
+  "concept": "hype-confidence",
+  "type": "poll",
+  "platform": "telegram",
+  "text": "💪 Whatever is coming, how confident are you in your driving skills?",
+  "ts": "2026-12-10T19:00:32.348647+00:00"
  }
 ]
