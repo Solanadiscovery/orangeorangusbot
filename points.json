@@ -1271,6 +1271,23 @@
    "invites": 0,
    "first": "2026-12-08T16:36:58.061750+00:00",
    "badges": []
+  },
+  "6920310537": {
+   "name": "Ninnzu Emily",
+   "pts": 10,
+   "x": "",
+   "checkin": "",
+   "day": {
+    "d": "2026-12-10",
+    "p": 10
+   },
+   "joined": true,
+   "strikes": 0,
+   "invites": 0,
+   "first": "2026-12-10T06:09:51.393864+00:00",
+   "badges": [
+    "first"
+   ]
   }
  },
  "tweets": {
