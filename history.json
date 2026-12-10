@@ -1806,5 +1806,13 @@
   "platform": "telegram",
   "text": "💪 Whatever is coming, how confident are you in your driving skills?",
   "ts": "2026-12-10T19:00:32.348647+00:00"
+ },
+ {
+  "id": "tg-engage-dec-01",
+  "concept": "engage-dec-01",
+  "type": "engage",
+  "platform": "telegram",
+  "text": "🏁 The Ape Speed Championship starts on 14 December! Have you already chosen your racer name? Tell us below. 🦧\n🎮 https://orangeracing.duckdns.org",
+  "ts": "2026-12-10T21:00:37.479079+00:00"
  }
 ]
