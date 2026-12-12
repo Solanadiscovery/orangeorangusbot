@@ -16,7 +16,7 @@ from zoneinfo import ZoneInfo
 import antiraid, content, countdown, groupfilters, points, tg
 
 ROOT = Path(__file__).parent
-RUN_SECONDS = 5 * 3600 + 40 * 60
+RUN_SECONDS = 5 * 3600  # 5h: i test all'avvio durano ~20 min e il job ha un limite di 355 min
 SLOT_WINDOW = datetime.timedelta(minutes=30)
 PIN_CHECK_EVERY = 1800
 COMMAND_POLL = 4  # secondi: i comandi in privato ricevono risposta quasi subito, il resto gira ogni minuto
