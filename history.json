@@ -1830,5 +1830,13 @@
   "platform": "telegram",
   "text": "Orango at the starting line: one hand on the wheel, one hand on a banana. Priorities. 🍌🏎",
   "ts": "2026-12-12T13:00:22.985322+00:00"
+ },
+ {
+  "id": "tg-poll-hype-teaser-wish",
+  "concept": "hype-teaser-wish",
+  "type": "poll",
+  "platform": "telegram",
+  "text": "🎁 How do you want the next big news to arrive?",
+  "ts": "2026-12-12T19:00:48.941400+00:00"
  }
 ]
