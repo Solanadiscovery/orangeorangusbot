@@ -1822,5 +1822,13 @@
   "platform": "telegram",
   "text": "🧠 Where do unconfirmed transactions wait before entering a block?",
   "ts": "2026-12-11T09:00:22.201753+00:00"
+ },
+ {
+  "id": "tg-meme-dec-01",
+  "concept": "meme-dec-01",
+  "type": "meme",
+  "platform": "telegram",
+  "text": "Orango at the starting line: one hand on the wheel, one hand on a banana. Priorities. 🍌🏎",
+  "ts": "2026-12-12T13:00:22.985322+00:00"
  }
 ]
