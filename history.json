@@ -1838,5 +1838,13 @@
   "platform": "telegram",
   "text": "🎁 How do you want the next big news to arrive?",
   "ts": "2026-12-12T19:00:48.941400+00:00"
+ },
+ {
+  "id": "tg-engage-dec-02",
+  "concept": "engage-dec-02",
+  "type": "engage",
+  "platform": "telegram",
+  "text": "🎥 Creator Contest is live until 20 December: make a post or video about the Ape Speed Championship on X and tag @OrangeOrangus. Full rules on our X. Who's in? 🙋",
+  "ts": "2026-12-12T21:00:55.192295+00:00"
  }
 ]
