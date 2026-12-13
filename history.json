@@ -1862,5 +1862,13 @@
   "platform": "telegram",
   "text": "Me: I'll play one quick race.\nAlso me, 3 hours later: just one more. 🦧🏁",
   "ts": "2026-12-13T13:01:00.483007+00:00"
+ },
+ {
+  "id": "tg-poll-hype-crew-name",
+  "concept": "hype-crew-name",
+  "type": "poll",
+  "platform": "telegram",
+  "text": "🏷 If your Orange Racing crew had a name, it would be...",
+  "ts": "2026-12-13T19:00:48.584388+00:00"
  }
 ]
