@@ -1846,5 +1846,13 @@
   "platform": "telegram",
   "text": "🎥 Creator Contest is live until 20 December: make a post or video about the Ape Speed Championship on X and tag @OrangeOrangus. Full rules on our X. Who's in? 🙋",
   "ts": "2026-12-12T21:00:55.192295+00:00"
+ },
+ {
+  "id": "tg-quiz-ngmi",
+  "concept": "ngmi",
+  "type": "quiz",
+  "platform": "telegram",
+  "text": "😬 In crypto slang, what does NGMI mean?",
+  "ts": "2026-12-13T09:00:56.120016+00:00"
  }
 ]
