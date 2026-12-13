@@ -1330,18 +1330,22 @@
   },
   "7386474686": {
    "name": "Yony",
-   "pts": 0,
+   "pts": 5,
    "x": "",
-   "checkin": "",
+   "checkin": "2026-12-13",
    "day": {
-    "d": "",
-    "p": 0
+    "d": "2026-12-13",
+    "p": 5
    },
    "joined": false,
    "strikes": 0,
    "invites": 0,
    "first": "2026-12-13T23:18:39.413096+00:00",
-   "badges": []
+   "badges": [
+    "first"
+   ],
+   "streak": 1,
+   "best_streak": 1
   }
  },
  "tweets": {
