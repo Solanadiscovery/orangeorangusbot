@@ -1870,5 +1870,13 @@
   "platform": "telegram",
   "text": "🏷 If your Orange Racing crew had a name, it would be...",
   "ts": "2026-12-13T19:00:48.584388+00:00"
+ },
+ {
+  "id": "tg-engage-dec-03",
+  "concept": "engage-dec-03",
+  "type": "engage",
+  "platform": "telegram",
+  "text": "🎄 Christmas track vibes: are you better uphill or downhill? Be honest. 🏔",
+  "ts": "2026-12-13T21:00:38.520975+00:00"
  }
 ]
