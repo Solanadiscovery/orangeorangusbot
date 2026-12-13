@@ -1854,5 +1854,13 @@
   "platform": "telegram",
   "text": "😬 In crypto slang, what does NGMI mean?",
   "ts": "2026-12-13T09:00:56.120016+00:00"
+ },
+ {
+  "id": "tg-meme-dec-02",
+  "concept": "meme-dec-02",
+  "type": "meme",
+  "platform": "telegram",
+  "text": "Me: I'll play one quick race.\nAlso me, 3 hours later: just one more. 🦧🏁",
+  "ts": "2026-12-13T13:01:00.483007+00:00"
  }
 ]
