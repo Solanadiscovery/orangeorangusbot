@@ -1902,5 +1902,13 @@
   "platform": "telegram",
   "text": "🍽 Snack of choice while you warm up for what's next?",
   "ts": "2026-12-14T19:00:15.304699+00:00"
+ },
+ {
+  "id": "tg-engage-dec-04",
+  "concept": "engage-dec-04",
+  "type": "engage",
+  "platform": "telegram",
+  "text": "🔗 Reminder: to sign up for the Ape Speed Championship you need a linked wallet in the game. Already done? ✅\n🎮 https://orangeracing.duckdns.org",
+  "ts": "2026-12-14T21:00:37.337034+00:00"
  }
 ]
