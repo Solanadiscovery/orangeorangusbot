@@ -1878,5 +1878,13 @@
   "platform": "telegram",
   "text": "🎄 Christmas track vibes: are you better uphill or downhill? Be honest. 🏔",
   "ts": "2026-12-13T21:00:38.520975+00:00"
+ },
+ {
+  "id": "tg-quiz-dex",
+  "concept": "dex",
+  "type": "quiz",
+  "platform": "telegram",
+  "text": "🔁 A DEX is a...",
+  "ts": "2026-12-14T09:00:53.763984+00:00"
  }
 ]
