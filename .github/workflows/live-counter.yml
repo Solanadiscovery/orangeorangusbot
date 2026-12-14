@@ -6,16 +6,23 @@ on:
 permissions:
   contents: write   # salva state.json e history.json
   actions: write    # il bot riavvia se stesso
-concurrency:
-  group: live-counter
-  cancel-in-progress: true   # il nuovo avvio sostituisce il precedente
 jobs:
-  bot:
+  tests:
+    # I test girano mentre il bot vecchio è ancora acceso.
     runs-on: ubuntu-latest
-    timeout-minutes: 355
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
-      - run: python -m unittest discover tests   # non parte se i test falliscono
+      - run: python -m unittest discover tests   # se falliscono il bot nuovo non parte
+  bot:
+    needs: tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    concurrency:
+      group: live-counter
+      cancel-in-progress: true   # il nuovo bot sostituisce il precedente solo a test passati
+    steps:
+      - uses: actions/checkout@v4
       - run: python bot.py
         env:
           BOT_TOKEN: ${{ secrets.BOT_TOKEN }}

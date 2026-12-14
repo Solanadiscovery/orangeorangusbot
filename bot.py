@@ -16,7 +16,8 @@ from zoneinfo import ZoneInfo
 import antiraid, content, countdown, groupfilters, points, tg
 
 ROOT = Path(__file__).parent
-RUN_SECONDS = 5 * 3600  # 5h: i test all'avvio durano ~20 min e il job ha un limite di 355 min
+RUN_SECONDS = 5 * 3600  # dopo 5h chiede il riavvio
+OVERLAP_SECONDS = 40 * 60  # resta acceso mentre il nuovo avvio fa i test (~20 min); limite job 355 min
 SLOT_WINDOW = datetime.timedelta(minutes=30)
 PIN_CHECK_EVERY = 1800
 COMMAND_POLL = 4  # secondi: i comandi in privato ricevono risposta quasi subito, il resto gira ogni minuto
@@ -472,9 +473,17 @@ def main():
     if "--preview" in sys.argv:
         print(Bot().preview_text())
         return
-    end, bot = time.time() + RUN_SECONDS, Bot()  # config e contenuti nuovi valgono dal riavvio successivo
-    next_tick = 0
-    while time.time() < end:
+    start, bot = time.time(), Bot()  # config e contenuti nuovi valgono dal riavvio successivo
+    next_tick, restarted = 0, False
+    # Dopo RUN_SECONDS chiede il riavvio ma resta acceso: il nuovo bot lo spegne
+    # (concurrency nel workflow) solo dopo che i suoi test sono passati.
+    while time.time() < start + RUN_SECONDS + OVERLAP_SECONDS:
+        if not restarted and time.time() >= start + RUN_SECONDS:
+            restarted = True
+            try:
+                restart_self()
+            except Exception as e:
+                print(f"Errore riavvio: {e}", flush=True)
         if time.time() >= next_tick:
             bot.tick()
             next_tick = time.time() + 60
@@ -486,7 +495,8 @@ def main():
             except Exception as e:
                 print(f"Errore comandi: {e}", flush=True)
         time.sleep(COMMAND_POLL)
-    restart_self()
+    if not restarted:
+        restart_self()
 
 
 if __name__ == "__main__":
