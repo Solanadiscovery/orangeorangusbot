@@ -1886,5 +1886,13 @@
   "platform": "telegram",
   "text": "🔁 A DEX is a...",
   "ts": "2026-12-14T09:00:53.763984+00:00"
+ },
+ {
+  "id": "tg-meme-dec-03",
+  "concept": "meme-dec-03",
+  "type": "meme",
+  "platform": "telegram",
+  "text": "Rug Gorilla tried to join the championship. Orango checked the name list: not in this jungle. 🦍🚫",
+  "ts": "2026-12-14T13:00:53.514783+00:00"
  }
 ]
