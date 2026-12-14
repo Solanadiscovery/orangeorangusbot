@@ -1894,5 +1894,13 @@
   "platform": "telegram",
   "text": "Rug Gorilla tried to join the championship. Orango checked the name list: not in this jungle. 🦍🚫",
   "ts": "2026-12-14T13:00:53.514783+00:00"
+ },
+ {
+  "id": "tg-poll-hype-pre-race-snack",
+  "concept": "hype-pre-race-snack",
+  "type": "poll",
+  "platform": "telegram",
+  "text": "🍽 Snack of choice while you warm up for what's next?",
+  "ts": "2026-12-14T19:00:15.304699+00:00"
  }
 ]
