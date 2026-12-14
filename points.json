@@ -1349,12 +1349,12 @@
   },
   "7870534791": {
    "name": "Starghost👻",
-   "pts": 10,
+   "pts": 15,
    "x": "",
-   "checkin": "",
+   "checkin": "2026-12-14",
    "day": {
     "d": "2026-12-14",
-    "p": 10
+    "p": 15
    },
    "joined": true,
    "strikes": 0,
@@ -1362,7 +1362,9 @@
    "first": "2026-12-14T04:01:53.890646+00:00",
    "badges": [
     "first"
-   ]
+   ],
+   "streak": 1,
+   "best_streak": 1
   }
  },
  "tweets": {
