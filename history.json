@@ -1934,5 +1934,13 @@
   "platform": "telegram",
   "text": "🔮 Your prediction skills: how close do you think you'll guess what's coming?",
   "ts": "2026-12-15T19:00:25.508390+00:00"
+ },
+ {
+  "id": "tg-engage-dec-05",
+  "concept": "engage-dec-05",
+  "type": "engage",
+  "platform": "telegram",
+  "text": "🎬 Creators, show us your style! Drop the link to your Ape Speed Championship post here so the Troop can support it. 🔥",
+  "ts": "2026-12-15T21:00:38.396005+00:00"
  }
 ]
