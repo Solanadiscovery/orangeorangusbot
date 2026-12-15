@@ -1382,6 +1382,23 @@
    "badges": [
     "first"
    ]
+  },
+  "6344248677": {
+   "name": "Ade l",
+   "pts": 10,
+   "x": "",
+   "checkin": "",
+   "day": {
+    "d": "2026-12-15",
+    "p": 10
+   },
+   "joined": true,
+   "strikes": 0,
+   "invites": 0,
+   "first": "2026-12-15T04:22:51.461129+00:00",
+   "badges": [
+    "first"
+   ]
   }
  },
  "tweets": {
