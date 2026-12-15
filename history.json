@@ -1926,5 +1926,13 @@
   "platform": "telegram",
   "text": "Nobody:\nOrango in the last corner: DRIFT MODE ACTIVATED 🌀🍊",
   "ts": "2026-12-15T13:00:59.311403+00:00"
+ },
+ {
+  "id": "tg-poll-hype-prediction-level",
+  "concept": "hype-prediction-level",
+  "type": "poll",
+  "platform": "telegram",
+  "text": "🔮 Your prediction skills: how close do you think you'll guess what's coming?",
+  "ts": "2026-12-15T19:00:25.508390+00:00"
  }
 ]
