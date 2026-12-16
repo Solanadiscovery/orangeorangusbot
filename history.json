@@ -1966,5 +1966,13 @@
   "platform": "telegram",
   "text": "📣 Are you telling your friends that something is cooking in the jungle?",
   "ts": "2026-12-16T19:00:10.882948+00:00"
+ },
+ {
+  "id": "tg-engage-dec-06",
+  "concept": "engage-dec-06",
+  "type": "engage",
+  "platform": "telegram",
+  "text": "⏱ What's your best lap time right now? Share it and see who's the fastest Peeler in the group.\n🎮 https://orangeracing.duckdns.org",
+  "ts": "2026-12-16T21:00:06.238595+00:00"
  }
 ]
