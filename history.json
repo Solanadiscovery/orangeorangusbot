@@ -1950,5 +1950,13 @@
   "platform": "telegram",
   "text": "⚠️ An 'admin' DMs you first offering help. What do you do?",
   "ts": "2026-12-16T09:00:51.314846+00:00"
+ },
+ {
+  "id": "tg-meme-dec-05",
+  "concept": "meme-dec-05",
+  "type": "meme",
+  "platform": "telegram",
+  "text": "When your friend says they're 'not competitive' and then rage-quits after second place. 😤🏎",
+  "ts": "2026-12-16T13:00:11.480084+00:00"
  }
 ]
