@@ -1958,5 +1958,13 @@
   "platform": "telegram",
   "text": "When your friend says they're 'not competitive' and then rage-quits after second place. 😤🏎",
   "ts": "2026-12-16T13:00:11.480084+00:00"
+ },
+ {
+  "id": "tg-poll-hype-spread-word",
+  "concept": "hype-spread-word",
+  "type": "poll",
+  "platform": "telegram",
+  "text": "📣 Are you telling your friends that something is cooking in the jungle?",
+  "ts": "2026-12-16T19:00:10.882948+00:00"
  }
 ]
