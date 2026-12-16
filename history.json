@@ -1942,5 +1942,13 @@
   "platform": "telegram",
   "text": "🎬 Creators, show us your style! Drop the link to your Ape Speed Championship post here so the Troop can support it. 🔥",
   "ts": "2026-12-15T21:00:38.396005+00:00"
+ },
+ {
+  "id": "tg-quiz-admin-dm",
+  "concept": "admin-dm",
+  "type": "quiz",
+  "platform": "telegram",
+  "text": "⚠️ An 'admin' DMs you first offering help. What do you do?",
+  "ts": "2026-12-16T09:00:51.314846+00:00"
  }
 ]
