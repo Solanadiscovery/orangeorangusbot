@@ -1998,5 +1998,13 @@
   "platform": "telegram",
   "text": "🎥 Preferred race camera?",
   "ts": "2026-12-17T19:00:16.737663+00:00"
+ },
+ {
+  "id": "tg-engage-dec-07",
+  "concept": "engage-dec-07",
+  "type": "engage",
+  "platform": "telegram",
+  "text": "🦧 Racer names are permanent. What name did you pick, and why?",
+  "ts": "2026-12-17T21:00:44.805911+00:00"
  }
 ]
