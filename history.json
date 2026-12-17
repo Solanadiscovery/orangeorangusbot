@@ -1990,5 +1990,13 @@
   "platform": "telegram",
   "text": "Orango's driving school, lesson 1: brakes are optional. Lesson 2: please use the brakes. 🦧",
   "ts": "2026-12-17T13:00:57.895820+00:00"
+ },
+ {
+  "id": "tg-poll-race-camera",
+  "concept": "race-camera",
+  "type": "poll",
+  "platform": "telegram",
+  "text": "🎥 Preferred race camera?",
+  "ts": "2026-12-17T19:00:16.737663+00:00"
  }
 ]
