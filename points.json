@@ -1399,6 +1399,23 @@
    "badges": [
     "first"
    ]
+  },
+  "8207599490": {
+   "name": "Morse||web3",
+   "pts": 10,
+   "x": "",
+   "checkin": "",
+   "day": {
+    "d": "2026-12-17",
+    "p": 10
+   },
+   "joined": true,
+   "strikes": 0,
+   "invites": 0,
+   "first": "2026-12-17T18:47:02.641913+00:00",
+   "badges": [
+    "first"
+   ]
   }
  },
  "tweets": {
