@@ -1982,5 +1982,13 @@
   "platform": "telegram",
   "text": "⛽ Ethereum gas fees are usually shown in...",
   "ts": "2026-12-17T09:00:07.600547+00:00"
+ },
+ {
+  "id": "tg-meme-dec-06",
+  "concept": "meme-dec-06",
+  "type": "meme",
+  "platform": "telegram",
+  "text": "Orango's driving school, lesson 1: brakes are optional. Lesson 2: please use the brakes. 🦧",
+  "ts": "2026-12-17T13:00:57.895820+00:00"
  }
 ]
