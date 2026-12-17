@@ -1974,5 +1974,13 @@
   "platform": "telegram",
   "text": "⏱ What's your best lap time right now? Share it and see who's the fastest Peeler in the group.\n🎮 https://orangeracing.duckdns.org",
   "ts": "2026-12-16T21:00:06.238595+00:00"
+ },
+ {
+  "id": "tg-quiz-eth-gas-unit",
+  "concept": "eth-gas-unit",
+  "type": "quiz",
+  "platform": "telegram",
+  "text": "⛽ Ethereum gas fees are usually shown in...",
+  "ts": "2026-12-17T09:00:07.600547+00:00"
  }
 ]
