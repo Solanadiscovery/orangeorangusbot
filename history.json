@@ -2030,5 +2030,13 @@
   "platform": "telegram",
   "text": "🔧 What should we polish first in the racing demo?",
   "ts": "2026-12-18T19:00:35.097185+00:00"
+ },
+ {
+  "id": "tg-engage-dec-08",
+  "concept": "engage-dec-08",
+  "type": "engage",
+  "platform": "telegram",
+  "text": "🧠 Share one tip for new players before the championship starts. Help the Troop get faster! 💨",
+  "ts": "2026-12-18T21:00:43.289457+00:00"
  }
 ]
