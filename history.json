@@ -2022,5 +2022,13 @@
   "platform": "telegram",
   "text": "POV: you finally picked your racer name and realise it's forever. Choose wisely, Peelers. 😅",
   "ts": "2026-12-18T13:00:14.016383+00:00"
+ },
+ {
+  "id": "tg-poll-race-feedback",
+  "concept": "race-feedback",
+  "type": "poll",
+  "platform": "telegram",
+  "text": "🔧 What should we polish first in the racing demo?",
+  "ts": "2026-12-18T19:00:35.097185+00:00"
  }
 ]
