@@ -2006,5 +2006,13 @@
   "platform": "telegram",
   "text": "🦧 Racer names are permanent. What name did you pick, and why?",
   "ts": "2026-12-17T21:00:44.805911+00:00"
+ },
+ {
+  "id": "tg-quiz-sol-block-time",
+  "concept": "sol-block-time",
+  "type": "quiz",
+  "platform": "telegram",
+  "text": "⚡ Roughly how fast is a Solana slot?",
+  "ts": "2026-12-18T09:00:03.956180+00:00"
  }
 ]
