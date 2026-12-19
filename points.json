@@ -1418,6 +1418,23 @@
    ],
    "streak": 1,
    "best_streak": 1
+  },
+  "1277711548": {
+   "name": "Variant 🔱",
+   "pts": 10,
+   "x": "",
+   "checkin": "",
+   "day": {
+    "d": "2026-12-19",
+    "p": 10
+   },
+   "joined": true,
+   "strikes": 0,
+   "invites": 0,
+   "first": "2026-12-19T10:27:59.677084+00:00",
+   "badges": [
+    "first"
+   ]
   }
  },
  "tweets": {
