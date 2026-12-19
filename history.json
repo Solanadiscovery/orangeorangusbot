@@ -2046,5 +2046,13 @@
   "platform": "telegram",
   "text": "🧱 Average Bitcoin block time?",
   "ts": "2026-12-19T09:00:16.743238+00:00"
+ },
+ {
+  "id": "tg-meme-dec-08",
+  "concept": "meme-dec-08",
+  "type": "meme",
+  "platform": "telegram",
+  "text": "December in the jungle: Christmas lights on the trees, engines in the garage, oranges everywhere. 🎄🍊",
+  "ts": "2026-12-19T13:00:40.626968+00:00"
  }
 ]
