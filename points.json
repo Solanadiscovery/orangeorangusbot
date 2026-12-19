@@ -1437,6 +1437,23 @@
    ],
    "streak": 1,
    "best_streak": 1
+  },
+  "8538323755": {
+   "name": "Sauce",
+   "pts": 10,
+   "x": "",
+   "checkin": "",
+   "day": {
+    "d": "2026-12-19",
+    "p": 10
+   },
+   "joined": true,
+   "strikes": 0,
+   "invites": 0,
+   "first": "2026-12-19T23:29:07.408300+00:00",
+   "badges": [
+    "first"
+   ]
   }
  },
  "tweets": {
