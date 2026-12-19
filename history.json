@@ -2038,5 +2038,13 @@
   "platform": "telegram",
   "text": "🧠 Share one tip for new players before the championship starts. Help the Troop get faster! 💨",
   "ts": "2026-12-18T21:00:43.289457+00:00"
+ },
+ {
+  "id": "tg-quiz-btc-block-time",
+  "concept": "btc-block-time",
+  "type": "quiz",
+  "platform": "telegram",
+  "text": "🧱 Average Bitcoin block time?",
+  "ts": "2026-12-19T09:00:16.743238+00:00"
  }
 ]
