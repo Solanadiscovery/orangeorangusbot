@@ -1421,12 +1421,12 @@
   },
   "1277711548": {
    "name": "Variant 🔱",
-   "pts": 10,
+   "pts": 15,
    "x": "",
-   "checkin": "",
+   "checkin": "2026-12-19",
    "day": {
     "d": "2026-12-19",
-    "p": 10
+    "p": 15
    },
    "joined": true,
    "strikes": 0,
@@ -1434,7 +1434,9 @@
    "first": "2026-12-19T10:27:59.677084+00:00",
    "badges": [
     "first"
-   ]
+   ],
+   "streak": 1,
+   "best_streak": 1
   }
  },
  "tweets": {
