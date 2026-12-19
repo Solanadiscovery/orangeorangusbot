@@ -2054,5 +2054,13 @@
   "platform": "telegram",
   "text": "December in the jungle: Christmas lights on the trees, engines in the garage, oranges everywhere. 🎄🍊",
   "ts": "2026-12-19T13:00:40.626968+00:00"
+ },
+ {
+  "id": "tg-poll-race-garage",
+  "concept": "race-garage",
+  "type": "poll",
+  "platform": "telegram",
+  "text": "🛠 First garage upgrade you'd want?",
+  "ts": "2026-12-19T19:00:39.122414+00:00"
  }
 ]
