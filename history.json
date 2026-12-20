@@ -2078,5 +2078,13 @@
   "platform": "telegram",
   "text": "🐋 In crypto slang, a 'whale' is...",
   "ts": "2026-12-20T09:00:41.144416+00:00"
+ },
+ {
+  "id": "tg-meme-dec-09",
+  "concept": "meme-dec-09",
+  "type": "meme",
+  "platform": "telegram",
+  "text": "Orango doesn't check the charts. Orango checks the lap times. ⏱🦧",
+  "ts": "2026-12-20T13:00:40.830644+00:00"
  }
 ]
