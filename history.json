@@ -2086,5 +2086,13 @@
   "platform": "telegram",
   "text": "Orango doesn't check the charts. Orango checks the lap times. ⏱🦧",
   "ts": "2026-12-20T13:00:40.830644+00:00"
+ },
+ {
+  "id": "tg-poll-race-character",
+  "concept": "race-character",
+  "type": "poll",
+  "platform": "telegram",
+  "text": "🦧 Who should be the next playable racer?",
+  "ts": "2026-12-20T19:00:26.330641+00:00"
  }
 ]
