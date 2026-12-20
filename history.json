@@ -2070,5 +2070,13 @@
   "platform": "telegram",
   "text": "📸 Post your best Orange Racing screenshot of the week. Let's fill the chat with speed. 🏎",
   "ts": "2026-12-19T21:00:11.193657+00:00"
+ },
+ {
+  "id": "tg-quiz-whale",
+  "concept": "whale",
+  "type": "quiz",
+  "platform": "telegram",
+  "text": "🐋 In crypto slang, a 'whale' is...",
+  "ts": "2026-12-20T09:00:41.144416+00:00"
  }
 ]
