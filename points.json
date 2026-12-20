@@ -1440,12 +1440,12 @@
   },
   "8538323755": {
    "name": "Sauce",
-   "pts": 15,
+   "pts": 20,
    "x": "kaidakairo",
-   "checkin": "2026-12-19",
+   "checkin": "2026-12-20",
    "day": {
-    "d": "2026-12-19",
-    "p": 15
+    "d": "2026-12-20",
+    "p": 5
    },
    "joined": true,
    "strikes": 0,
@@ -1455,8 +1455,8 @@
     "first"
    ],
    "x_changed": false,
-   "streak": 1,
-   "best_streak": 1
+   "streak": 2,
+   "best_streak": 2
   }
  },
  "tweets": {
