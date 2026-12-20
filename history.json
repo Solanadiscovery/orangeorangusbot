@@ -2094,5 +2094,13 @@
   "platform": "telegram",
   "text": "🦧 Who should be the next playable racer?",
   "ts": "2026-12-20T19:00:26.330641+00:00"
+ },
+ {
+  "id": "tg-engage-dec-10",
+  "concept": "engage-dec-10",
+  "type": "engage",
+  "platform": "telegram",
+  "text": "👋 New here? Welcome to the jungle! Pick your racer name, try a race and tell us how it went.\n🎮 https://orangeracing.duckdns.org",
+  "ts": "2026-12-20T21:00:33.306410+00:00"
  }
 ]
