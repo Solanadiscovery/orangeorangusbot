@@ -2118,5 +2118,13 @@
   "platform": "telegram",
   "text": "That moment you overtake someone on the last corner and pretend it was planned. 😎🏁",
   "ts": "2026-12-21T13:04:06.430622+00:00"
+ },
+ {
+  "id": "tg-poll-puzzle-booster",
+  "concept": "puzzle-booster",
+  "type": "poll",
+  "platform": "telegram",
+  "text": "🍍 Best booster for the fruit puzzle game?",
+  "ts": "2026-12-21T19:00:19.177393+00:00"
  }
 ]
