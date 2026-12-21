@@ -1457,6 +1457,23 @@
    "x_changed": false,
    "streak": 2,
    "best_streak": 2
+  },
+  "7272549267": {
+   "name": "Meekz",
+   "pts": 10,
+   "x": "",
+   "checkin": "",
+   "day": {
+    "d": "2026-12-21",
+    "p": 10
+   },
+   "joined": true,
+   "strikes": 0,
+   "invites": 0,
+   "first": "2026-12-21T11:16:26.326931+00:00",
+   "badges": [
+    "first"
+   ]
   }
  },
  "tweets": {
