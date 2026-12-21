@@ -2102,5 +2102,13 @@
   "platform": "telegram",
   "text": "👋 New here? Welcome to the jungle! Pick your racer name, try a race and tell us how it went.\n🎮 https://orangeracing.duckdns.org",
   "ts": "2026-12-20T21:00:33.306410+00:00"
+ },
+ {
+  "id": "tg-quiz-paper-hands",
+  "concept": "paper-hands",
+  "type": "quiz",
+  "platform": "telegram",
+  "text": "🧻 'Paper hands' means someone who...",
+  "ts": "2026-12-21T09:00:38.019044+00:00"
  }
 ]
