@@ -2158,5 +2158,13 @@
   "platform": "telegram",
   "text": "🎮 Which game should get the next big update?",
   "ts": "2026-12-22T19:00:56.475689+00:00"
+ },
+ {
+  "id": "tg-engage-dec-12",
+  "concept": "engage-dec-12",
+  "type": "engage",
+  "platform": "telegram",
+  "text": "🎨 Creator Contest idea time: meme, short video, or epic race clip? What are you making?",
+  "ts": "2026-12-22T21:00:30.369670+00:00"
  }
 ]
