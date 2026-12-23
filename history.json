@@ -2166,5 +2166,13 @@
   "platform": "telegram",
   "text": "🎨 Creator Contest idea time: meme, short video, or epic race clip? What are you making?",
   "ts": "2026-12-22T21:00:30.369670+00:00"
+ },
+ {
+  "id": "tg-quiz-orangutan-alone",
+  "concept": "orangutan-alone",
+  "type": "quiz",
+  "platform": "telegram",
+  "text": "🌳 Adult orangutans mostly live...",
+  "ts": "2026-12-23T09:00:44.647859+00:00"
  }
 ]
