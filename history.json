@@ -2182,5 +2182,13 @@
   "platform": "telegram",
   "text": "Santa asked Orango what he wants for Christmas. Orango: 'a faster lap'. 🎅🍊",
   "ts": "2026-12-23T13:00:37.373647+00:00"
+ },
+ {
+  "id": "tg-poll-game-session",
+  "concept": "game-session",
+  "type": "poll",
+  "platform": "telegram",
+  "text": "⏳ How long is your ideal game session?",
+  "ts": "2026-12-23T19:00:35.938419+00:00"
  }
 ]
