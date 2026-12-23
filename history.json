@@ -2190,5 +2190,13 @@
   "platform": "telegram",
   "text": "⏳ How long is your ideal game session?",
   "ts": "2026-12-23T19:00:35.938419+00:00"
+ },
+ {
+  "id": "tg-engage-dec-13",
+  "concept": "engage-dec-13",
+  "type": "engage",
+  "platform": "telegram",
+  "text": "🗓 The championship runs until 6 January. How many races are you planning to play? 🦧\n🎮 https://orangeracing.duckdns.org",
+  "ts": "2026-12-23T21:00:53.816311+00:00"
  }
 ]
