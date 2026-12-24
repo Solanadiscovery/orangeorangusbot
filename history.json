@@ -2222,5 +2222,13 @@
   "platform": "telegram",
   "text": "📊 Weekly leaderboard with virtual points: in or out?",
   "ts": "2026-12-24T19:00:37.332966+00:00"
+ },
+ {
+  "id": "tg-engage-dec-14",
+  "concept": "engage-dec-14",
+  "type": "engage",
+  "platform": "telegram",
+  "text": "🔥 Rate your hype for the Ape Speed Championship from 1 to 10. Go!",
+  "ts": "2026-12-24T21:00:11.895673+00:00"
  }
 ]
