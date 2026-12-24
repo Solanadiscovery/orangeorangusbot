@@ -7,7 +7,7 @@
   500
  ],
  "slots": {
-  "telegram": "2026-12-23 22:00",
+  "telegram": "2026-12-24 10:00",
   "x": "2026-10-24 11:30",
   "telegram_poll": "2026-12-23 20:00"
  },
@@ -17,7 +17,7 @@
  "welcome_id": 15963,
  "last_type": {
   "x": "hype",
-  "telegram": "engage",
+  "telegram": "quiz",
   "telegram_poll": "poll"
  },
  "filters": {

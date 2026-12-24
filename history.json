@@ -2198,5 +2198,13 @@
   "platform": "telegram",
   "text": "🗓 The championship runs until 6 January. How many races are you planning to play? 🦧\n🎮 https://orangeracing.duckdns.org",
   "ts": "2026-12-23T21:00:53.816311+00:00"
+ },
+ {
+  "id": "tg-quiz-orange-color",
+  "concept": "orange-color",
+  "type": "quiz",
+  "platform": "telegram",
+  "text": "🍊 What came first in English?",
+  "ts": "2026-12-24T09:00:52.367333+00:00"
  }
 ]
