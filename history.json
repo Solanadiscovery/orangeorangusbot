@@ -2214,5 +2214,13 @@
   "platform": "telegram",
   "text": "Peelers waiting for the next race to start like: 👀👀👀",
   "ts": "2026-12-24T13:00:39.923945+00:00"
+ },
+ {
+  "id": "tg-poll-game-leaderboard",
+  "concept": "game-leaderboard",
+  "type": "poll",
+  "platform": "telegram",
+  "text": "📊 Weekly leaderboard with virtual points: in or out?",
+  "ts": "2026-12-24T19:00:37.332966+00:00"
  }
 ]
