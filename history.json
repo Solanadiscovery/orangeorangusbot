@@ -2254,5 +2254,13 @@
   "platform": "telegram",
   "text": "🏷 Best name for a Troop gaming night?",
   "ts": "2026-12-25T19:00:41.646605+00:00"
+ },
+ {
+  "id": "tg-engage-dec-15",
+  "concept": "engage-dec-15",
+  "type": "engage",
+  "platform": "telegram",
+  "text": "🤝 Who are you training with before the championship? Tag your racing buddy.",
+  "ts": "2026-12-25T21:00:58.385217+00:00"
  }
 ]
