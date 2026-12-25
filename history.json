@@ -2230,5 +2230,13 @@
   "platform": "telegram",
   "text": "🔥 Rate your hype for the Ape Speed Championship from 1 to 10. Go!",
   "ts": "2026-12-24T21:00:11.895673+00:00"
+ },
+ {
+  "id": "tg-quiz-banana-curve",
+  "concept": "banana-curve",
+  "type": "quiz",
+  "platform": "telegram",
+  "text": "🍌 Why do bananas curve?",
+  "ts": "2026-12-25T09:00:59.119068+00:00"
  }
 ]
