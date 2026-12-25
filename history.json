@@ -2238,5 +2238,13 @@
   "platform": "telegram",
   "text": "🍌 Why do bananas curve?",
   "ts": "2026-12-25T09:00:59.119068+00:00"
+ },
+ {
+  "id": "tg-meme-dec-14",
+  "concept": "meme-dec-14",
+  "type": "meme",
+  "platform": "telegram",
+  "text": "Orango's New Year's resolution: fewer crashes. Probability: low. 🦧💥",
+  "ts": "2026-12-25T13:00:38.615666+00:00"
  }
 ]
