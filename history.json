@@ -2246,5 +2246,13 @@
   "platform": "telegram",
   "text": "Orango's New Year's resolution: fewer crashes. Probability: low. 🦧💥",
   "ts": "2026-12-25T13:00:38.615666+00:00"
+ },
+ {
+  "id": "tg-poll-game-name",
+  "concept": "game-name",
+  "type": "poll",
+  "platform": "telegram",
+  "text": "🏷 Best name for a Troop gaming night?",
+  "ts": "2026-12-25T19:00:41.646605+00:00"
  }
 ]
