@@ -2278,5 +2278,13 @@
   "platform": "telegram",
   "text": "Me explaining to my family why I'm screaming at a jungle racing game at 11 PM. 🙈",
   "ts": "2026-12-26T13:00:52.087033+00:00"
+ },
+ {
+  "id": "tg-poll-community-event",
+  "concept": "community-event",
+  "type": "poll",
+  "platform": "telegram",
+  "text": "🎉 Next community event?",
+  "ts": "2026-12-26T19:00:10.605018+00:00"
  }
 ]
