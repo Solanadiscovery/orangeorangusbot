@@ -2286,5 +2286,13 @@
   "platform": "telegram",
   "text": "🎉 Next community event?",
   "ts": "2026-12-26T19:00:10.605018+00:00"
+ },
+ {
+  "id": "tg-engage-dec-16",
+  "concept": "engage-dec-16",
+  "type": "engage",
+  "platform": "telegram",
+  "text": "💬 Our Discord is buzzing with racers. Come say hi and find people to race with!\n💬 https://discord.gg/nMsM9ETSQs",
+  "ts": "2026-12-26T21:00:03.106366+00:00"
  }
 ]
