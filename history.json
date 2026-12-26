@@ -2262,5 +2262,13 @@
   "platform": "telegram",
   "text": "🤝 Who are you training with before the championship? Tag your racing buddy.",
   "ts": "2026-12-25T21:00:58.385217+00:00"
+ },
+ {
+  "id": "tg-quiz-drift",
+  "concept": "drift",
+  "type": "quiz",
+  "platform": "telegram",
+  "text": "🏎 In racing, a 'drift' is when you...",
+  "ts": "2026-12-26T09:00:55.819197+00:00"
  }
 ]
