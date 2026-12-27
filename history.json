@@ -2302,5 +2302,13 @@
   "platform": "telegram",
   "text": "🏁 'Pole position' means...",
   "ts": "2026-12-27T09:00:09.763481+00:00"
+ },
+ {
+  "id": "tg-meme-dec-16",
+  "concept": "meme-dec-16",
+  "type": "meme",
+  "platform": "telegram",
+  "text": "The jungle has two seasons: racing season and memes about racing season. 🍊",
+  "ts": "2026-12-27T13:00:25.538223+00:00"
  }
 ]
