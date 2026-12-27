@@ -2310,5 +2310,13 @@
   "platform": "telegram",
   "text": "The jungle has two seasons: racing season and memes about racing season. 🍊",
   "ts": "2026-12-27T13:00:25.538223+00:00"
+ },
+ {
+  "id": "tg-poll-community-call",
+  "concept": "community-call",
+  "type": "poll",
+  "platform": "telegram",
+  "text": "🎙 Would you join a voice chat with the team?",
+  "ts": "2026-12-27T19:00:01.508586+00:00"
  }
 ]
