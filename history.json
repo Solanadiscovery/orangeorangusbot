@@ -2294,5 +2294,13 @@
   "platform": "telegram",
   "text": "💬 Our Discord is buzzing with racers. Come say hi and find people to race with!\n💬 https://discord.gg/nMsM9ETSQs",
   "ts": "2026-12-26T21:00:03.106366+00:00"
+ },
+ {
+  "id": "tg-quiz-pole-position",
+  "concept": "pole-position",
+  "type": "quiz",
+  "platform": "telegram",
+  "text": "🏁 'Pole position' means...",
+  "ts": "2026-12-27T09:00:09.763481+00:00"
  }
 ]
