@@ -2318,5 +2318,13 @@
   "platform": "telegram",
   "text": "🎙 Would you join a voice chat with the team?",
   "ts": "2026-12-27T19:00:01.508586+00:00"
+ },
+ {
+  "id": "tg-engage-dec-17",
+  "concept": "engage-dec-17",
+  "type": "engage",
+  "platform": "telegram",
+  "text": "🎧 What's playing in your headphones while you race? Drop your championship playlist.",
+  "ts": "2026-12-27T21:00:10.988647+00:00"
  }
 ]
