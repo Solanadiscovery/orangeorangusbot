@@ -2342,5 +2342,13 @@
   "platform": "telegram",
   "text": "Orango after one lucky win: 'I'm basically a pro now.' 🦧🏆",
   "ts": "2026-12-28T13:00:37.573428+00:00"
+ },
+ {
+  "id": "tg-poll-community-language",
+  "concept": "community-language",
+  "type": "poll",
+  "platform": "telegram",
+  "text": "🌍 Which language do you speak most?",
+  "ts": "2026-12-28T19:00:18.447048+00:00"
  }
 ]
