@@ -2374,5 +2374,13 @@
   "platform": "telegram",
   "text": "Bananas on the track? Orango calls that a snack break. 🍌",
   "ts": "2026-12-29T13:00:25.619699+00:00"
+ },
+ {
+  "id": "tg-poll-community-help",
+  "concept": "community-help",
+  "type": "poll",
+  "platform": "telegram",
+  "text": "🫂 How would you like to help the Troop?",
+  "ts": "2026-12-29T19:00:50.518604+00:00"
  }
 ]
