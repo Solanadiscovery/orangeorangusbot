@@ -2390,5 +2390,13 @@
   "platform": "telegram",
   "text": "📣 Creator Contest closes on 20 December. Last call, creators: what are you still working on? ⏳",
   "ts": "2026-12-29T21:00:57.891202+00:00"
+ },
+ {
+  "id": "tg-quiz-chequered-flag",
+  "concept": "chequered-flag",
+  "type": "quiz",
+  "platform": "telegram",
+  "text": "🏁 What does the chequered flag mean?",
+  "ts": "2026-12-30T09:00:15.101398+00:00"
  }
 ]
