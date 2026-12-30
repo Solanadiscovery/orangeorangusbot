@@ -2406,5 +2406,13 @@
   "platform": "telegram",
   "text": "When the multiplayer lobby fills up and you see your rival's name: here we go again. 😤",
   "ts": "2026-12-30T13:00:05.178197+00:00"
+ },
+ {
+  "id": "tg-poll-community-updates",
+  "concept": "community-updates",
+  "type": "poll",
+  "platform": "telegram",
+  "text": "📰 Favourite kind of dev update?",
+  "ts": "2026-12-30T19:00:28.266362+00:00"
  }
 ]
