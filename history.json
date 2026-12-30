@@ -2398,5 +2398,13 @@
   "platform": "telegram",
   "text": "🏁 What does the chequered flag mean?",
   "ts": "2026-12-30T09:00:15.101398+00:00"
+ },
+ {
+  "id": "tg-meme-dec-19",
+  "concept": "meme-dec-19",
+  "type": "meme",
+  "platform": "telegram",
+  "text": "When the multiplayer lobby fills up and you see your rival's name: here we go again. 😤",
+  "ts": "2026-12-30T13:00:05.178197+00:00"
  }
 ]
