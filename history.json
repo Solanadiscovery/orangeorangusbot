@@ -2422,5 +2422,13 @@
   "platform": "telegram",
   "text": "🦧 Biggest mistake you made in your last race? We've all been there. 😂",
   "ts": "2026-12-30T21:00:30.138660+00:00"
+ },
+ {
+  "id": "tg-quiz-mango-family",
+  "concept": "mango-family",
+  "type": "quiz",
+  "platform": "telegram",
+  "text": "🥭 Mangoes belong to the same plant family as...",
+  "ts": "2026-12-31T09:00:39.787534+00:00"
  }
 ]
