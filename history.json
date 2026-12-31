@@ -2438,5 +2438,13 @@
   "platform": "telegram",
   "text": "Orango's pit crew: three oranges and a very confused parrot. 🦜🍊",
   "ts": "2026-12-31T13:00:54.167865+00:00"
+ },
+ {
+  "id": "tg-poll-community-welcome",
+  "concept": "community-welcome",
+  "type": "poll",
+  "platform": "telegram",
+  "text": "👋 Best way to welcome new Peelers?",
+  "ts": "2026-12-31T19:00:11.873088+00:00"
  }
 ]
