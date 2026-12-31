@@ -2430,5 +2430,13 @@
   "platform": "telegram",
   "text": "🥭 Mangoes belong to the same plant family as...",
   "ts": "2026-12-31T09:00:39.787534+00:00"
+ },
+ {
+  "id": "tg-meme-dec-20",
+  "concept": "meme-dec-20",
+  "type": "meme",
+  "platform": "telegram",
+  "text": "Orango's pit crew: three oranges and a very confused parrot. 🦜🍊",
+  "ts": "2026-12-31T13:00:54.167865+00:00"
  }
 ]
