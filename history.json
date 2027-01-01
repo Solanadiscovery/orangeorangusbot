@@ -2454,5 +2454,13 @@
   "platform": "telegram",
   "text": "🏁 Championship racers: how's your week going? Share your progress!",
   "ts": "2026-12-31T21:00:01.826510+00:00"
+ },
+ {
+  "id": "tg-quiz-pineapple-years",
+  "concept": "pineapple-years",
+  "type": "quiz",
+  "platform": "telegram",
+  "text": "🍍 How long can a pineapple take to grow?",
+  "ts": "2027-01-01T09:00:31.097419+00:00"
  }
 ]
