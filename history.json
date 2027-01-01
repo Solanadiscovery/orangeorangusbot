@@ -2478,5 +2478,13 @@
   "platform": "telegram",
   "text": "🐦 How often do you join X raids?",
   "ts": "2027-01-01T19:00:27.913988+00:00"
+ },
+ {
+  "id": "tg-engage-dec-23",
+  "concept": "engage-dec-23",
+  "type": "engage",
+  "platform": "telegram",
+  "text": "🎁 What would make your holidays perfect: a new personal best, a win against your rival, or both?",
+  "ts": "2027-01-01T21:00:44.498951+00:00"
  }
 ]
